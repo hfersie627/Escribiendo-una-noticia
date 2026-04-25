@@ -1,0 +1,1175 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE ode SYSTEM "content.dtd">
+<ode xmlns="http://www.intef.es/xsd/ode" version="2.0">
+<userPreferences>
+  <userPreference>
+    <key>theme</key>
+    <value>neo</value>
+  </userPreference>
+</userPreferences>
+<odeResources>
+  <odeResource>
+    <key>odeId</key>
+    <value>20260425162522VF90K9</value>
+  </odeResource>
+  <odeResource>
+    <key>odeVersionId</key>
+    <value>202604251625221AROYY</value>
+  </odeResource>
+  <odeResource>
+    <key>exe_version</key>
+    <value>3.0</value>
+  </odeResource>
+</odeResources>
+<odeProperties>
+  <odeProperty>
+    <key>pp_title</key>
+    <value>Escribiendo una noticia</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_subtitle</key>
+    <value>Nuestro telediario</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_author</key>
+    <value>Herminia Fernández Sieiro</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_description</key>
+    <value>Proyecto para 2ºESO</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_lang</key>
+    <value>es</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_license</key>
+    <value>creative commons: attribution - share alike 4.0</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_licenseUrl</key>
+    <value>https://creativecommons.org/licenses/by-sa/4.0/</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_theme</key>
+    <value>neo</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_exelearning_version</key>
+    <value>v4.0.0-rc2</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_modified</key>
+    <value>1777034641703</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addExeLink</key>
+    <value>true</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addPagination</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addSearchBox</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addAccessibilityToolbar</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addMathJax</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>exportSource</key>
+    <value>true</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_globalFont</key>
+    <value>default</value>
+  </odeProperty>
+</odeProperties>
+<odeNavStructures>
+<odeNavStructure>
+  <odePageId>page-mocsnbrt-fz2kdorgf</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Presentación</pageName>
+  <odeNavStructureOrder>0</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Presentación</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Presentación</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mocsnbrt-fz2kdorgf</odePageId>
+      <odeBlockId>block-1777020142747-d0v2u1qbu</odeBlockId>
+      <blockName>ESCRIBIENDO UNA NOTICIA</blockName>
+      <iconName>activity</iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mocsnbrt-fz2kdorgf</odePageId>
+          <odeBlockId>block-1777020142747-d0v2u1qbu</odeBlockId>
+          <odeIdeviceId>idevice-1777020142742-e9x6z79cn</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p style="text-align: justify;">Este proyecto tiene como objetivo que el alumnado aprenda a redactar una noticia periodística, comprendiendo su estructura, finalidad y características principales.</p>
+<p style="text-align: justify;">A lo largo de las sesiones, el alumnado analizará ejemplos reales, buscará información, planificará y redactará su propia noticia, que será publicada para compartirla con el resto del grupo.</p>
+<p style="text-align: justify;">Este proyecto fomenta el uso responsable de las tecnologías digitales, el trabajo colaborativo y el desarrollo de la competencia lingüística.</p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1777020142742-e9x6z79cn","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p style=\"text-align: justify;\">Este proyecto tiene como objetivo que el alumnado aprenda a redactar una noticia periodística, comprendiendo su estructura, finalidad y características principales.</p>\n<p style=\"text-align: justify;\">A lo largo de las sesiones, el alumnado analizará ejemplos reales, buscará información, planificará y redactará su propia noticia, que será publicada para compartirla con el resto del grupo.</p>\n<p style=\"text-align: justify;\">Este proyecto fomenta el uso responsable de las tecnologías digitales, el trabajo colaborativo y el desarrollo de la competencia lingüística.</p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mocsnbrv-59a1tpnxm</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Protección de datos</pageName>
+  <odeNavStructureOrder>1</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Protección de datos</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Protección de datos</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mocsnbrv-59a1tpnxm</odePageId>
+      <odeBlockId>block-1777020524594-nljlwmwl5</odeBlockId>
+      <blockName>SEAMOS RESPONSABLES</blockName>
+      <iconName>observe</iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mocsnbrv-59a1tpnxm</odePageId>
+          <odeBlockId>block-1777020524594-nljlwmwl5</odeBlockId>
+          <odeIdeviceId>idevice-1777020524591-5uq9f20ra</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p style="text-align: justify;">Durante el desarrollo de este proyecto es importante hacer un uso adecuado de las herramientas digitales.</p>
+<p style="text-align: justify;">Por ello, se deben seguir estas normas:</p>
+<ol>
+<li>No compartir datos personales (nombre completo, dirección, teléfono, etc.).</li>
+<li>No publicar imágenes de otras personas sin su permiso.</li>
+<li>Utilizar internet de forma responsable.</li>
+<li>Respetar a los demás en los espacios digitales.</li>
+<li>El uso de las tecnologías en este proyecto se realizará de forma segura, responsable y respetuosa.</li>
+</ol>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1777020524591-5uq9f20ra","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p style=\"text-align: justify;\">Durante el desarrollo de este proyecto es importante hacer un uso adecuado de las herramientas digitales.</p>\n<p style=\"text-align: justify;\">Por ello, se deben seguir estas normas:</p>\n<ol>\n<li>No compartir datos personales (nombre completo, dirección, teléfono, etc.).</li>\n<li>No publicar imágenes de otras personas sin su permiso.</li>\n<li>Utilizar internet de forma responsable.</li>\n<li>Respetar a los demás en los espacios digitales.</li>\n<li>El uso de las tecnologías en este proyecto se realizará de forma segura, responsable y respetuosa.</li>\n</ol>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mocsnbrv-nm8o0v0e1</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Producto final</pageName>
+  <odeNavStructureOrder>2</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Producto final</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Producto final</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mocsnbrv-nm8o0v0e1</odePageId>
+      <odeBlockId>block-1777020595428-skibcye20</odeBlockId>
+      <blockName>LA META</blockName>
+      <iconName>english</iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mocsnbrv-nm8o0v0e1</odePageId>
+          <odeBlockId>block-1777020595428-skibcye20</odeBlockId>
+          <odeIdeviceId>idevice-1777020595424-uxhwd9a3h</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p style="text-align: justify;">El producto final de este proyecto consistirá en la elaboración de una noticia.</p>
+<p style="text-align: justify;">Cada alumno o alumna deberá redactar una noticia siguiendo las características del género periodístico.</p>
+<p style="text-align: justify;">La noticia deberá incluir:</p>
+<ul>
+<li style="text-align: justify;">Un titular claro.</li>
+<li style="text-align: justify;">Una entradilla que resuma la información.</li>
+<li style="text-align: justify;">Un cuerpo donde se desarrollen los hechos.<br /></li>
+</ul>
+<p style="text-align: justify;">Además, deberá:</p>
+<ul>
+<li style="text-align: justify;">Estar bien organizada.</li>
+<li style="text-align: justify;">No tener faltas de ortografía.</li>
+<li style="text-align: justify;">Ser clara y comprensible.<br /></li>
+</ul>
+<p style="text-align: justify;">La noticia será publicada en un espacio digital para compartirla con el resto del grupo.</p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1777020595424-uxhwd9a3h","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p style=\"text-align: justify;\">El producto final de este proyecto consistirá en la elaboración de una noticia.</p>\n<p style=\"text-align: justify;\">Cada alumno o alumna deberá redactar una noticia siguiendo las características del género periodístico.</p>\n<p style=\"text-align: justify;\">La noticia deberá incluir:</p>\n<ul>\n<li style=\"text-align: justify;\">Un titular claro.</li>\n<li style=\"text-align: justify;\">Una entradilla que resuma la información.</li>\n<li style=\"text-align: justify;\">Un cuerpo donde se desarrollen los hechos.<br /></li>\n</ul>\n<p style=\"text-align: justify;\">Además, deberá:</p>\n<ul>\n<li style=\"text-align: justify;\">Estar bien organizada.</li>\n<li style=\"text-align: justify;\">No tener faltas de ortografía.</li>\n<li style=\"text-align: justify;\">Ser clara y comprensible.<br /></li>\n</ul>\n<p style=\"text-align: justify;\">La noticia será publicada en un espacio digital para compartirla con el resto del grupo.</p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mocsnbrv-ih26c4ie8</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Recursos alumnado</pageName>
+  <odeNavStructureOrder>3</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Recursos alumnado</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Recursos alumnado</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mocsnbrv-ih26c4ie8</odePageId>
+      <odeBlockId>block-1777020611074-pnk47z8ox</odeBlockId>
+      <blockName>QUÉ TE PROPORCIONARÉ</blockName>
+      <iconName>guide</iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mocsnbrv-ih26c4ie8</odePageId>
+          <odeBlockId>block-1777020611074-pnk47z8ox</odeBlockId>
+          <odeIdeviceId>idevice-1777020611072-sj62x19td</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>En este espacio encontrarás diferentes recursos que te ayudarán a realizar el proyecto:</p>
+<ul>
+<li>Ejemplos de noticias.</li>
+<li>Explicaciones.</li>
+<li>Actividades.</li>
+</ul>
+<p>Utiliza estos materiales para comprender mejor el contenido y realizar tu trabajo.</p>
+<p><br /></p>
+<p><a href="https://padlet.com/hfersie627/escribiendo-una-noticia-1z0xmijbta6b2f4l" title="">https://padlet.com/hfersie627/escribiendo-una-noticia-1z0xmijbta6b2f4l</a></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1777020611072-sj62x19td","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>En este espacio encontrarás diferentes recursos que te ayudarán a realizar el proyecto:</p>\n<ul>\n<li>Ejemplos de noticias.</li>\n<li>Explicaciones.</li>\n<li>Actividades.</li>\n</ul>\n<p>Utiliza estos materiales para comprender mejor el contenido y realizar tu trabajo.</p>\n<p><br /></p>\n<p><a href=\"https://padlet.com/hfersie627/escribiendo-una-noticia-1z0xmijbta6b2f4l\" title=\"\">https://padlet.com/hfersie627/escribiendo-una-noticia-1z0xmijbta6b2f4l</a></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mocsnbrw-3hj58otqe</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Recursos docente</pageName>
+  <odeNavStructureOrder>4</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Recursos docente</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Recursos docente</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mocsnbrw-3hj58otqe</odePageId>
+      <odeBlockId>block-1777021036359-62huadrva</odeBlockId>
+      <blockName>RECURSOS PARA EL PROFESORADO</blockName>
+      <iconName>present</iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mocsnbrw-3hj58otqe</odePageId>
+          <odeBlockId>block-1777021036359-62huadrva</odeBlockId>
+          <odeIdeviceId>idevice-1777021036358-w00c490p3</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p style="text-align: justify;">En este espacio se recogen diferentes herramientas digitales que pueden ser utilizadas para el desarrollo del proyecto.</p>
+<p style="text-align: justify;">Estas herramientas permiten organizar los contenidos, crear materiales y facilitar el aprendizaje del alumnado.</p>
+<p><br /></p>
+<p><a href="https://www.symbaloo.com/shared/AAAAAaJjIt0AA41-5EMIMA==" title="">https://www.symbaloo.com/shared/AAAAAaJjIt0AA41-5EMIMA==</a></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1777021036358-w00c490p3","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p style=\"text-align: justify;\">En este espacio se recogen diferentes herramientas digitales que pueden ser utilizadas para el desarrollo del proyecto.</p>\n<p style=\"text-align: justify;\">Estas herramientas permiten organizar los contenidos, crear materiales y facilitar el aprendizaje del alumnado.</p>\n<p><br /></p>\n<p><a href=\"https://www.symbaloo.com/shared/AAAAAaJjIt0AA41-5EMIMA==\" title=\"\">https://www.symbaloo.com/shared/AAAAAaJjIt0AA41-5EMIMA==</a></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mocsnbrw-pm2a8aziv</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Línea temporal</pageName>
+  <odeNavStructureOrder>5</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Línea temporal</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Línea temporal</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mocsnbrw-pm2a8aziv</odePageId>
+      <odeBlockId>block-1777021560525-ggbgai3ym</odeBlockId>
+      <blockName>ORGANIZACIÓN DEL PROYECTO</blockName>
+      <iconName>chrono</iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mocsnbrw-pm2a8aziv</odePageId>
+          <odeBlockId>block-1777021560525-ggbgai3ym</odeBlockId>
+          <odeIdeviceId>idevice-1777021560523-xm0pv50wr</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p style="text-align: justify;"><img src="{{context_path}}/content/resources/ Mapa mental.pdf" alt="" />A continuación se presenta la organización del proyecto por sesiones, donde se indican las tareas que se realizarán, el tipo de agrupamiento, el uso de herramientas digitales y los objetivos de cada actividad.</p>
+<p style="text-align: justify;"><a href="https://canva.link/zczd0ktfma78ov3" title="">https://canva.link/zczd0ktfma78ov3</a></p>
+<p><img src="{{context_path}}/content/resources/ Mapa mental.pdf" alt="" width="NaN" height="NaN" /><img src="{{context_path}}/content/resources/ Mapa mental.pdf" alt="" /></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1777021560523-xm0pv50wr","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p style=\"text-align: justify;\"><img src=\"{{context_path}}/content/resources/ Mapa mental.pdf\" alt=\"\" />A continuación se presenta la organización del proyecto por sesiones, donde se indican las tareas que se realizarán, el tipo de agrupamiento, el uso de herramientas digitales y los objetivos de cada actividad.</p>\n<p style=\"text-align: justify;\"><a href=\"https://canva.link/zczd0ktfma78ov3\" title=\"\">https://canva.link/zczd0ktfma78ov3</a></p>\n<p><img src=\"{{context_path}}/content/resources/ Mapa mental.pdf\" alt=\"\" width=\"NaN\" height=\"NaN\" /><img src=\"{{context_path}}/content/resources/ Mapa mental.pdf\" alt=\"\" /></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mocsnbrw-z214bgxcz</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Actividades y criterios</pageName>
+  <odeNavStructureOrder>6</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Actividades y criterios</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Actividades y criterios</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mocsnbrw-z214bgxcz</odePageId>
+      <odeBlockId>block-1777021987429-bqkrm67d1</odeBlockId>
+      <blockName>ACTIVIDADES Y CRITERIOS DE EVALUACIÓN</blockName>
+      <iconName>activity</iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mocsnbrw-z214bgxcz</odePageId>
+          <odeBlockId>block-1777021987429-bqkrm67d1</odeBlockId>
+          <odeIdeviceId>idevice-1777021987426-oth27juyl</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p style="text-align: justify;">A lo largo del proyecto se desarrollan diferentes actividades que están relacionadas con los criterios de evaluación de la materia.</p>
+<p style="text-align: justify;">Estas actividades permiten trabajar la comprensión, la expresión escrita y el uso de herramientas digitales.</p>
+<table border="1" style="width: 100%; height: 392px;">
+<tbody>
+<tr style="height: 33px;">
+<td style="width: 33.2747%; height: 33px; text-align: center;"><strong>TAREA</strong></td>
+<td style="width: 33.2747%; height: 33px; text-align: center;"><strong>DESCRIPCIÓN</strong></td>
+<td style="width: 33.2761%; height: 33px; text-align: center;"><strong>CRITERIO</strong></td>
+</tr>
+<tr style="height: 33px;">
+<td style="width: 33.2747%; height: 33px; text-align: center;">Act. 1</td>
+<td style="width: 33.2747%; height: 33px; text-align: center;">¿Qué es una noticia?</td>
+<td style="width: 33.2761%; height: 33px; text-align: center;">2.1</td>
+</tr>
+<tr style="height: 57px;">
+<td style="width: 33.2747%; height: 57px; text-align: center;">Act. 2</td>
+<td style="width: 33.2747%; height: 57px; text-align: center;">Comprensión de noticias</td>
+<td style="width: 33.2761%; height: 57px; text-align: center;">4.1</td>
+</tr>
+<tr style="height: 33px;">
+<td style="width: 33.2747%; height: 33px; text-align: center;">Act. 3</td>
+<td style="width: 33.2747%; height: 33px; text-align: center;">Partes de una noticia</td>
+<td style="width: 33.2761%; height: 33px; text-align: center;">4.2</td>
+</tr>
+<tr style="height: 57px;">
+<td style="width: 33.2747%; height: 57px; text-align: center;">Act. 4</td>
+<td style="width: 33.2747%; height: 57px; text-align: center;">Búsqueda de noticias reales</td>
+<td style="width: 33.2761%; height: 57px; text-align: center;">6.1</td>
+</tr>
+<tr style="height: 57px;">
+<td style="width: 33.2747%; height: 57px; text-align: center;">Act. 5</td>
+<td style="width: 33.2747%; height: 57px; text-align: center;">Planificación de la noticia</td>
+<td style="width: 33.2761%; height: 57px; text-align: center;">5.1</td>
+</tr>
+<tr style="height: 57px;">
+<td style="width: 33.2747%; height: 57px; text-align: center;">Act. 6</td>
+<td style="width: 33.2747%; height: 57px; text-align: center;">Redacción de la noticia</td>
+<td style="width: 33.2761%; height: 57px;">
+<p style="text-align: center;">5.2</p>
+</td>
+</tr>
+<tr>
+<td style="width: 33.2747%; text-align: center;">Act. 7 </td>
+<td style="width: 33.2747%; text-align: center;">Revisión entre iguales</td>
+<td style="width: 33.2761%;">
+<p style="text-align: center;">9.1</p>
+</td>
+</tr>
+<tr style="height: 33px;">
+<td style="width: 33.2747%; height: 33px; text-align: center;">Act. 8</td>
+<td style="width: 33.2747%; height: 33px; text-align: center;">Publicación de la noticia</td>
+<td style="width: 33.2761%; height: 33px; text-align: center;">3.1</td>
+</tr>
+</tbody>
+</table>
+<p><br /></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1777021987426-oth27juyl","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p style=\"text-align: justify;\">A lo largo del proyecto se desarrollan diferentes actividades que están relacionadas con los criterios de evaluación de la materia.</p>\n<p style=\"text-align: justify;\">Estas actividades permiten trabajar la comprensión, la expresión escrita y el uso de herramientas digitales.</p>\n<table border=\"1\" style=\"width: 100%; height: 392px;\">\n<tbody>\n<tr style=\"height: 33px;\">\n<td style=\"width: 33.2747%; height: 33px; text-align: center;\"><strong>TAREA</strong></td>\n<td style=\"width: 33.2747%; height: 33px; text-align: center;\"><strong>DESCRIPCIÓN</strong></td>\n<td style=\"width: 33.2761%; height: 33px; text-align: center;\"><strong>CRITERIO</strong></td>\n</tr>\n<tr style=\"height: 33px;\">\n<td style=\"width: 33.2747%; height: 33px; text-align: center;\">Act. 1</td>\n<td style=\"width: 33.2747%; height: 33px; text-align: center;\">¿Qué es una noticia?</td>\n<td style=\"width: 33.2761%; height: 33px; text-align: center;\">2.1</td>\n</tr>\n<tr style=\"height: 57px;\">\n<td style=\"width: 33.2747%; height: 57px; text-align: center;\">Act. 2</td>\n<td style=\"width: 33.2747%; height: 57px; text-align: center;\">Comprensión de noticias</td>\n<td style=\"width: 33.2761%; height: 57px; text-align: center;\">4.1</td>\n</tr>\n<tr style=\"height: 33px;\">\n<td style=\"width: 33.2747%; height: 33px; text-align: center;\">Act. 3</td>\n<td style=\"width: 33.2747%; height: 33px; text-align: center;\">Partes de una noticia</td>\n<td style=\"width: 33.2761%; height: 33px; text-align: center;\">4.2</td>\n</tr>\n<tr style=\"height: 57px;\">\n<td style=\"width: 33.2747%; height: 57px; text-align: center;\">Act. 4</td>\n<td style=\"width: 33.2747%; height: 57px; text-align: center;\">Búsqueda de noticias reales</td>\n<td style=\"width: 33.2761%; height: 57px; text-align: center;\">6.1</td>\n</tr>\n<tr style=\"height: 57px;\">\n<td style=\"width: 33.2747%; height: 57px; text-align: center;\">Act. 5</td>\n<td style=\"width: 33.2747%; height: 57px; text-align: center;\">Planificación de la noticia</td>\n<td style=\"width: 33.2761%; height: 57px; text-align: center;\">5.1</td>\n</tr>\n<tr style=\"height: 57px;\">\n<td style=\"width: 33.2747%; height: 57px; text-align: center;\">Act. 6</td>\n<td style=\"width: 33.2747%; height: 57px; text-align: center;\">Redacción de la noticia</td>\n<td style=\"width: 33.2761%; height: 57px;\">\n<p style=\"text-align: center;\">5.2</p>\n</td>\n</tr>\n<tr>\n<td style=\"width: 33.2747%; text-align: center;\">Act. 7 </td>\n<td style=\"width: 33.2747%; text-align: center;\">Revisión entre iguales</td>\n<td style=\"width: 33.2761%;\">\n<p style=\"text-align: center;\">9.1</p>\n</td>\n</tr>\n<tr style=\"height: 33px;\">\n<td style=\"width: 33.2747%; height: 33px; text-align: center;\">Act. 8</td>\n<td style=\"width: 33.2747%; height: 33px; text-align: center;\">Publicación de la noticia</td>\n<td style=\"width: 33.2761%; height: 33px; text-align: center;\">3.1</td>\n</tr>\n</tbody>\n</table>\n<p><br /></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mocsnbrx-ns0ycnumi</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Evaluación</pageName>
+  <odeNavStructureOrder>7</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Evaluación</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Evaluación</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mocsnbrx-ns0ycnumi</odePageId>
+      <odeBlockId>block-1777022384905-5ugv2rcq3</odeBlockId>
+      <blockName>EVALUACIÓN DEL PROYECTO</blockName>
+      <iconName>agreement</iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mocsnbrx-ns0ycnumi</odePageId>
+          <odeBlockId>block-1777022384905-5ugv2rcq3</odeBlockId>
+          <odeIdeviceId>idevice-1777022384903-00t95jzlk</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p style="text-align: justify;">Para evaluar el aprendizaje del alumnado se utilizarán diferentes instrumentos de evaluación que permitirán obtener una visión completa tanto del proceso como del resultado final.</p>
+<p style="text-align: justify;">Se emplearán los siguientes instrumentos:</p>
+<ul>
+<li style="text-align: justify;">Rúbrica del producto final.</li>
+<li style="text-align: justify;">Lista de cotejo del proceso.</li>
+<li style="text-align: justify;">Diana de autoevaluación.</li>
+</ul>
+<p style="text-align: justify;">Estos instrumentos permitirán evaluar el trabajo realizado, la participación, el uso de herramientas digitales y la calidad del producto final.</p>
+<p style="text-align: justify;"><a href="https://docs.google.com/document/d/1re7MJD5AhXSqhTyXS_l2vo9-qMMoSyP6isC1e6o9ukc/edit?usp=sharing">https://docs.google.com/document/d/1re7MJD5AhXSqhTyXS_l2vo9-qMMoSyP6isC1e6o9ukc/edit?usp=sharing</a></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1777022384903-00t95jzlk","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p style=\"text-align: justify;\">Para evaluar el aprendizaje del alumnado se utilizarán diferentes instrumentos de evaluación que permitirán obtener una visión completa tanto del proceso como del resultado final.</p>\n<p style=\"text-align: justify;\">Se emplearán los siguientes instrumentos:</p>\n<ul>\n<li style=\"text-align: justify;\">Rúbrica del producto final.</li>\n<li style=\"text-align: justify;\">Lista de cotejo del proceso.</li>\n<li style=\"text-align: justify;\">Diana de autoevaluación.</li>\n</ul>\n<p style=\"text-align: justify;\">Estos instrumentos permitirán evaluar el trabajo realizado, la participación, el uso de herramientas digitales y la calidad del producto final.</p>\n<p style=\"text-align: justify;\"><a href=\"https://docs.google.com/document/d/1re7MJD5AhXSqhTyXS_l2vo9-qMMoSyP6isC1e6o9ukc/edit?usp=sharing\">https://docs.google.com/document/d/1re7MJD5AhXSqhTyXS_l2vo9-qMMoSyP6isC1e6o9ukc/edit?usp=sharing</a></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mocsnbrx-72ci35rgh</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Guía didáctica</pageName>
+  <odeNavStructureOrder>8</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Guía didáctica</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Guía didáctica</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mocsnbrx-72ci35rgh</odePageId>
+      <odeBlockId>block-1777022603041-s703vte5s</odeBlockId>
+      <blockName>GUIANDO EL PROCESO</blockName>
+      <iconName>interactive</iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mocsnbrx-72ci35rgh</odePageId>
+          <odeBlockId>block-1777022603041-s703vte5s</odeBlockId>
+          <odeIdeviceId>idevice-1777022603036-thaoj3g2i</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p style="text-align: justify;">Este proyecto está diseñado para el alumnado de 2º de Educación Secundaria Obligatoria dentro de la materia de Lengua Castellana y Literatura.</p>
+<p style="text-align: justify;">El objetivo principal es que el alumnado sea capaz de comprender y producir textos periodísticos, concretamente noticias, utilizando de manera adecuada la lengua y las herramientas digitales.</p>
+<p style="text-align: justify;"><strong></strong></p>
+<p style="text-align: justify;"><strong>ORGANIZACIÓN DEL PROYECTO</strong></p>
+<p style="text-align: justify;">El proyecto se desarrolla a lo largo de varias sesiones en las que el alumnado:</p>
+<ul style="text-align: justify;">
+<li>Analiza qué es una notici</li>
+<li>Comprende textos periodísticos</li>
+<li>Identifica sus partes</li>
+<li>Busca información</li>
+<li>Planifica y redacta su propia noticia</li>
+<li>Revisa y mejora su trabajo</li>
+<li>Publica el producto final</li>
+</ul>
+<p style="text-align: justify;"><strong></strong></p>
+<p style="text-align: justify;"><strong>RELACIÓN CON LOS CRITERIOS</strong></p>
+<p style="text-align: justify;">Las actividades del proyecto están vinculadas a los criterios de evaluación trabajados en la materia, permitiendo evaluar la comprensión, la expresión escrita y el uso de herramientas digitales.</p>
+<p style="text-align: justify;">(Esta relación puede consultarse en el apartado “Actividades y criterios”)</p>
+<p style="text-align: justify;"><strong></strong></p>
+<p style="text-align: justify;"><strong>USO DE TECNOLOGÍAS DIGITALES</strong></p>
+<p style="text-align: justify;">Durante el proyecto se emplean herramientas como:</p>
+<ol style="text-align: justify;">
+<li>Google Docs</li>
+<li>Padlet</li>
+<li>Symbaloo</li>
+<li>Classroom</li>
+</ol>
+<p style="text-align: justify;">Estas herramientas facilitan el aprendizaje, la organización de la información y la publicación de los trabajos.</p>
+<p style="text-align: justify;"><strong></strong></p>
+<p style="text-align: justify;"><strong>ATENCIÓN A LA DIVERSIDAD</strong></p>
+<p style="text-align: justify;">El proyecto permite adaptaciones según el ritmo del alumnado:</p>
+<p style="text-align: justify;">-Trabajo individual y en parejas<br />-Uso de apoyos visuales<br />-Adaptación de tareas</p>
+<p style="text-align: justify;"><strong></strong></p>
+<p style="text-align: justify;"><strong>RECOMENDACIONES</strong></p>
+<p style="text-align: justify;">Se recomienda fomentar la participación activa del alumnado, el trabajo colaborativo y el uso responsable de las tecnologías digitales a través del acompañamiento del docente.</p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1777022603036-thaoj3g2i","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p style=\"text-align: justify;\">Este proyecto está diseñado para el alumnado de 2º de Educación Secundaria Obligatoria dentro de la materia de Lengua Castellana y Literatura.</p>\n<p style=\"text-align: justify;\">El objetivo principal es que el alumnado sea capaz de comprender y producir textos periodísticos, concretamente noticias, utilizando de manera adecuada la lengua y las herramientas digitales.</p>\n<p style=\"text-align: justify;\"><strong></strong></p>\n<p style=\"text-align: justify;\"><strong>ORGANIZACIÓN DEL PROYECTO</strong></p>\n<p style=\"text-align: justify;\">El proyecto se desarrolla a lo largo de varias sesiones en las que el alumnado:</p>\n<ul style=\"text-align: justify;\">\n<li>Analiza qué es una notici</li>\n<li>Comprende textos periodísticos</li>\n<li>Identifica sus partes</li>\n<li>Busca información</li>\n<li>Planifica y redacta su propia noticia</li>\n<li>Revisa y mejora su trabajo</li>\n<li>Publica el producto final</li>\n</ul>\n<p style=\"text-align: justify;\"><strong></strong></p>\n<p style=\"text-align: justify;\"><strong>RELACIÓN CON LOS CRITERIOS</strong></p>\n<p style=\"text-align: justify;\">Las actividades del proyecto están vinculadas a los criterios de evaluación trabajados en la materia, permitiendo evaluar la comprensión, la expresión escrita y el uso de herramientas digitales.</p>\n<p style=\"text-align: justify;\">(Esta relación puede consultarse en el apartado “Actividades y criterios”)</p>\n<p style=\"text-align: justify;\"><strong></strong></p>\n<p style=\"text-align: justify;\"><strong>USO DE TECNOLOGÍAS DIGITALES</strong></p>\n<p style=\"text-align: justify;\">Durante el proyecto se emplean herramientas como:</p>\n<ol style=\"text-align: justify;\">\n<li>Google Docs</li>\n<li>Padlet</li>\n<li>Symbaloo</li>\n<li>Classroom</li>\n</ol>\n<p style=\"text-align: justify;\">Estas herramientas facilitan el aprendizaje, la organización de la información y la publicación de los trabajos.</p>\n<p style=\"text-align: justify;\"><strong></strong></p>\n<p style=\"text-align: justify;\"><strong>ATENCIÓN A LA DIVERSIDAD</strong></p>\n<p style=\"text-align: justify;\">El proyecto permite adaptaciones según el ritmo del alumnado:</p>\n<p style=\"text-align: justify;\">-Trabajo individual y en parejas<br />-Uso de apoyos visuales<br />-Adaptación de tareas</p>\n<p style=\"text-align: justify;\"><strong></strong></p>\n<p style=\"text-align: justify;\"><strong>RECOMENDACIONES</strong></p>\n<p style=\"text-align: justify;\">Se recomienda fomentar la participación activa del alumnado, el trabajo colaborativo y el uso responsable de las tecnologías digitales a través del acompañamiento del docente.</p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mocsnbrx-3bmvzkd66</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Créditos</pageName>
+  <odeNavStructureOrder>9</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Créditos</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Créditos</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mocsnbrx-3bmvzkd66</odePageId>
+      <odeBlockId>block-1777022882304-p2yl9g2y3</odeBlockId>
+      <blockName>CRÉDITOS</blockName>
+      <iconName>think</iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mocsnbrx-3bmvzkd66</odePageId>
+          <odeBlockId>block-1777022882304-p2yl9g2y3</odeBlockId>
+          <odeIdeviceId>idevice-1777022882301-20vy6kf5q</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p><strong>Autor: </strong>Herminia Fernández Sieiro.</p>
+<p><strong>Título del proyecto: </strong>Escribiendo una noticia.</p>
+<p><strong>Nivel educativo:</strong> 2º de Educación Secundaría Obligatoria.</p>
+<p><strong>Descripción: </strong>Proyecto didáctico para el aprendizaje de la redacción de noticias, integrando el uso de herramientas digitales.</p>
+<p><strong>Licencia:</strong> Este recurso se comparte balo licencia Creative Commons (CC BY-NC).</p>
+<p><strong>Descargar archivo editable del proyecto:</strong> <a href="https://drive.google.com/file/d/1cGz5EWoqE7gl7R-AF_Z3KUQDLSjeNZLU/view?usp=sharing">https://drive.google.com/file/d/1cGz5EWoqE7gl7R-AF_Z3KUQDLSjeNZLU/view?usp=sharing</a></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1777022882301-20vy6kf5q","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p><strong>Autor: </strong>Herminia Fernández Sieiro.</p>\n<p><strong>Título del proyecto: </strong>Escribiendo una noticia.</p>\n<p><strong>Nivel educativo:</strong> 2º de Educación Secundaría Obligatoria.</p>\n<p><strong>Descripción: </strong>Proyecto didáctico para el aprendizaje de la redacción de noticias, integrando el uso de herramientas digitales.</p>\n<p><strong>Licencia:</strong> Este recurso se comparte balo licencia Creative Commons (CC BY-NC).</p>\n<p><strong>Descargar archivo editable del proyecto:</strong> <a href=\"https://drive.google.com/file/d/1cGz5EWoqE7gl7R-AF_Z3KUQDLSjeNZLU/view?usp=sharing\">https://drive.google.com/file/d/1cGz5EWoqE7gl7R-AF_Z3KUQDLSjeNZLU/view?usp=sharing</a></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+</odeNavStructures>
+</ode>
